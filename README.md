@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:0A66C2,100:00F7FF&height=260&section=header&text=Ramappa%20Yaragudri&fontSize=56&fontAlignY=36&animation=fadeIn&fontColor=ffffff&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast%20%7C%20ISE%20Student&descAlignY=58&descSize=18" alt="Ramappa Yaragudri Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=280&section=header&text=Ramappa%20Yaragudri&fontSize=65&fontAlignY=35&animation=fadeIn&fontColor=ffffff&desc=Full%20Stack%20Developer%20|%20ISE%20Student%20|%20Tech%20Enthusiast&descAlignY=58&descSize=18"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&height=45&lines=Java+%26+Python+Developer;Full+Stack+Web+Developer;HTML%2C+CSS%2C+JavaScript+%26+React.js;Flask+%26+Node.js+Backend+Builder;Exploring+AI%2C+LLMs+%26+Gen+AI;Always+Learning+New+Technologies" alt="Typing SVG" />
