@@ -1,10 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=280&section=header&text=Ramappa%20Yaragudri&fontSize=65&fontAlignY=35&animation=fadeIn&fontColor=ffffff&desc=Full%20Stack%20Developer%20|%20AI%20%26%20ML%20Enthusiast%20|%20ISE%20Student&descAlignY=58&descSize=18"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:0A66C2,100:00F7FF&height=260&section=header&text=Ramappa%20Yaragudri&fontSize=56&fontAlignY=36&animation=fadeIn&fontColor=ffffff&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast%20%7C%20ISE%20Student&descAlignY=58&descSize=18" alt="Ramappa Yaragudri Header" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Java+%26+Python+Developer;Full+Stack+Web+Developer;HTML+CSS+JavaScript+%26+React.js;Flask+%26+Node.js+Backend+Builder;Exploring+AI%2C+LLMs+%26+Gen+AI;Always+Learning+New+Technologies" />
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&height=45&lines=Java+%26+Python+Developer;Full+Stack+Web+Developer;HTML%2C+CSS%2C+JavaScript+%26+React.js;Flask+%26+Node.js+Backend+Builder;Exploring+AI%2C+LLMs+%26+Gen+AI;Always+Learning+New+Technologies" alt="Typing SVG" />
+</a>
 
-<img src="https://komarev.com/ghpvc/?username=ramappayaragudri1&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+<br/>
+
+<img src="https://visitor-badge.laobi.icu/badge?page_id=ramappayaragudri1.ramappayaragudri1&left_text=Profile%20Views&left_color=0A66C2&right_color=0e75b6&logo=github&height=28" alt="Profile Views" />
+<img src="https://img.shields.io/badge/Open%20to%20Work-Software%20Engineer-00C853?style=for-the-badge&logo=target&logoColor=white" alt="Open to Work" />
+<a href="https://ramappayaragudri1.github.io/Portfolio_Website/">
+  <img src="https://img.shields.io/badge/Portfolio-Live%20Site-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
 
 </div>
 
@@ -33,6 +41,8 @@ https://leetcode.com/u/rameshyaragudri
 🔗 **Portfolio Website:**  
 https://ramappayaragudri1.github.io/Portfolio_Website/
 
+<br clear="right"/>
+
 ---
 
 # 🚀 Career Objective
@@ -56,15 +66,18 @@ B.E. Information Science and Engineering student with strong skills in Java, DSA
 
 ## 🏛 KLS Gogte Institute of Technology, Belagavi
 🎓 Bachelor of Engineering in Information Science and Engineering  
-📅 Sept 2023 – Sept 2027 | 📊 **CGPA:** 7.33 / 10  
+📅 Sept 2023 – Sept 2027 
+📊 **CGPA:** 7.33 / 10  
 
 ## 🏫 Govt SSB Horatti PU College, Yadahalli
 📘 12th / PUC, Karnataka State Board  
-📅 Sep 2021 – Mar 2023 | 📊 **Percentage:** 78.83%  
+📅 Sep 2021 – Mar 2023 
+📊 **Percentage:** 78.83%  
 
 ## 🏫 Govt High School, Uttur
 📗 10th / SSLC, Karnataka State Board  
-📅 Jun 2020 – Jul 2021 | 📊 **Percentage:** 85.92%  
+📅 Jun 2020 – Jul 2021 
+📊 **Percentage:** 85.92%  
 
 ---
 
@@ -299,11 +312,11 @@ Features Included:
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ramappayaragudri1&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="180em" src="https://github-stats-extended.vercel.app/api?username=ramappayaragudri1&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=ramappayaragudri1&theme=tokyonight&hide_border=true"/>
+<img height="180em" src="https://streak-stats.demolab.com/?user=ramappayaragudri1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramappayaragudri1&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ramappayaragudri1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 </div>
 
@@ -347,6 +360,6 @@ while(!success) {
 
 ## 🚀 “Code • Create • Innovate • Repeat”
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00F7FF&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:0A66C2,100:00F7FF&height=120&section=footer" alt="Footer" />
 
 </div>
