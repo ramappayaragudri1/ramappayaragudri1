@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=280&section=header&text=Ramappa%20Yaragudri&fontSize=65&fontAlignY=35&animation=fadeIn&fontColor=ffffff&desc=Full%20Stack%20Developer%20|%20ISE%20Student%20|%20Tech%20Enthusiast&descAlignY=58&descSize=18"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=280&section=header&text=Ramappa%20Yaragudri&fontSize=65&fontAlignY=35&animation=fadeIn&fontColor=ffffff&desc=Full%20Stack%20Developer%20|%20AI%20%26%20ML%20Enthusiast%20|%20ISE%20Student&descAlignY=58&descSize=18"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Java+Developer;HTML+CSS+JavaScript+Expert;React.js+Frontend+Developer;Building+Modern+Web+Applications;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Java+%26+Python+Developer;Full+Stack+Web+Developer;HTML+CSS+JavaScript+%26+React.js;Flask+%26+Node.js+Backend+Builder;Exploring+AI%2C+LLMs+%26+Gen+AI;Always+Learning+New+Technologies" />
 
 <img src="https://komarev.com/ghpvc/?username=ramappayaragudri1&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
 
@@ -15,9 +15,10 @@
 <img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
 👨‍💻 **Ramappa Basappa Yaragudri**  
-🎓 B.E. Information Science & Engineering Student  
-📍 Mudhol, Bagalkot, Karnataka  
+🎓 B.E. Information Science & Engineering Student @ **KLS Gogte Institute of Technology, Belagavi**  
+📍 Mudhol, Bagalkot / Belagavi, Karnataka  
 
+📱 **Phone:** +91 9353637667  
 📧 **Email:** rameshyaragudri101@gmail.com  
 
 🔗 **LinkedIn:**  
@@ -26,23 +27,44 @@ https://www.linkedin.com/in/ramappa-yaragudri
 🔗 **GitHub:**  
 https://github.com/ramappayaragudri1
 
+🔗 **LeetCode:**  
+https://leetcode.com/u/rameshyaragudri
+
 🔗 **Portfolio Website:**  
 https://ramappayaragudri1.github.io/Portfolio_Website/
+
 ---
 
 # 🚀 Career Objective
 
 ```js
 const ramappa = {
-    role: "Aspiring Software Developer",
-    skills: ["Java", "Python", "JavaScript", "React"],
-    passion: "Building Interactive and Scalable Applications",
-    learning: "Full Stack Development",
+    role: "Aspiring Software Engineer",
+    skills: ["Java", "Python", "DSA", "SQL", "JavaScript", "React", "Node.js", "Flask"],
+    aiInterests: ["Generative AI", "LLMs", "AI Agents", "Prompt Engineering"],
+    passion: "Building Scalable, Impactful Full Stack & AI Solutions",
+    learning: "Full Stack Development & Gen AI",
     openToWork: true
 };
 ```
 
-Results-driven Information Science student passionate about developing modern, responsive, and scalable software solutions using web technologies and programming skills.
+B.E. Information Science and Engineering student with strong skills in Java, DSA, SQL, and Web Development. Seeking an entry-level Software Engineer role to apply problem-solving skills and build scalable, impactful software solutions.
+
+---
+
+# 🎓 Education
+
+## 🏛 KLS Gogte Institute of Technology, Belagavi
+🎓 Bachelor of Engineering in Information Science and Engineering  
+📅 Sept 2023 – Sept 2027 | 📊 **CGPA:** 7.33 / 10  
+
+## 🏫 Govt SSB Horatti PU College, Yadahalli
+📘 12th / PUC, Karnataka State Board  
+📅 Sep 2021 – Mar 2023 | 📊 **Percentage:** 78.83%  
+
+## 🏫 Govt High School, Uttur
+📗 10th / SSLC, Karnataka State Board  
+📅 Jun 2020 – Jul 2021 | 📊 **Percentage:** 85.92%  
 
 ---
 
@@ -50,27 +72,39 @@ Results-driven Information Science student passionate about developing modern, r
 
 <div align="center">
 
-## 👨‍💻 Languages
+## 👨‍💻 Programming Languages
 
 <img src="https://skillicons.dev/icons?i=c,python,java,javascript" />
 
 ---
 
-## 🌐 Frontend Development
+## 🌐 Frontend & Web Technologies
 
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" />
 
+`Phaser 3` • `Chart.js` • `Leaflet.js` • `jsPDF`
+
 ---
 
-## ⚙ Backend & Database
+## ⚙ Cloud, Backend & Database
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,sqlite" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,firebase,mysql,sqlite,mongodb" />
+
+`REST APIs` • `MongoDB Atlas`
+
+---
+
+## 🤖 AI & Gen AI
+
+`Generative AI` • `LLMs` • `AI Agents` • `Prompt Engineering` • `Scikit-learn`
 
 ---
 
 ## 🧰 Tools & Platforms
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,netlify" />
+
+`NetBeans`
 
 </div>
 
@@ -88,6 +122,10 @@ Results-driven Information Science student passionate about developing modern, r
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
+<a href="https://leetcode.com/u/rameshyaragudri">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black">
+</a>
+
 <a href="mailto:rameshyaragudri101@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
 </a>
@@ -100,11 +138,13 @@ Results-driven Information Science student passionate about developing modern, r
 
 ```css
 Programming Fundamentals
-Object Oriented Programming
-Data Structures & Algorithms
-Database Management Systems
+Object Oriented Programming (OOP)
+Data Structures & Algorithms (DSA)
+Database Management Systems (DBMS)
 Operating Systems
+Computer Networks
 Web Development
+AI & Machine Learning (AI & ML)
 ```
 
 ---
@@ -113,28 +153,58 @@ Web Development
 
 ## 🌟 Web Development Intern — SkillCraft Technology
 
-📅 Aug 2025
+📅 Aug 2025 – Aug 2025
 
-✔ Developed 4 frontend applications using HTML, CSS, and JavaScript  
-✔ Improved user experience with responsive UI design  
-✔ Completed projects independently within internship duration  
+✔ Developed and delivered 4 interactive web applications using HTML, CSS, and JavaScript, focusing on responsive design, usability, and dynamic user interactions  
+✔ Implemented a responsive landing page with interactive navigation, hover effects, and scroll-based styling to improve user experience across devices  
+✔ Built Calculator, Tic-Tac-Toe, and To-Do applications using JavaScript DOM manipulation, event handling, input validation, game-state management, and task management features  
 
 ---
 
 # 🚀 Academic Projects
 
-## 🎮 Flappy Bird Game
+## 🚇 MetroFlow AI
 
-```java
-Features:
-✔ Physics-based bird movement
-✔ Collision detection
-✔ Difficulty modes
-✔ High-score storage using File I/O
-✔ Java Swing animations
+```python
+Tech Stack:
+Python + Flask REST APIs
+JavaScript + SQLite
+Chart.js + Leaflet.js + Scikit-learn
 ```
 
-📅 Sept 2025 – Nov 2025
+✔ Built a full-stack AI-powered metro platform using Flask REST APIs and a Random Forest ML model to predict passenger demand at 15-minute intervals, considering weather, holidays, and special events  
+✔ Implemented graph-based shortest-path routing, interactive Leaflet.js metro maps, and Chart.js passenger analytics  
+✔ Built an intelligent Metro-Pilot assistant with SQLite-based prediction history  
+
+---
+
+## 🎮 EscapeRealm
+
+```js
+Tech Stack:
+JavaScript + Phaser 3
+Node.js + Express.js
+MongoDB Atlas
+```
+
+✔ Built a full-stack cyberpunk 2D platformer with Single Player, AI Co-Op, and AI vs You modes using Phaser 3 and JavaScript  
+✔ Developed authentication and REST APIs with Node.js/Express.js  
+✔ Implemented persistent player progress and coin management using MongoDB Atlas  
+
+---
+
+## 🌱 SoilAI Cloud Lab
+
+```python
+Tech Stack:
+Python + Flask REST APIs
+JavaScript + Firebase
+Chart.js + jsPDF
+```
+
+✔ Built a full-stack geotechnical analytics platform using Flask REST APIs to automate Moisture Content, Dry Density, OMC, and MDD calculations with real-time result visualization  
+✔ Implemented Firebase Authentication, multi-user access, and interactive Chart.js compaction curves  
+✔ Added rule-based recommendations and professional PDF report generation using jsPDF  
 
 ---
 
@@ -147,10 +217,25 @@ Node.js + Express.js
 SQLite Database
 ```
 
-✔ User Registration  
-✔ Event Scheduling  
-✔ CRUD Operations  
+✔ User Registration & Event Browsing  
+✔ Admin-Controlled & Conflict-Free Scheduling  
+✔ CRUD Operations with SQLite Data Storage  
 ✔ Responsive Frontend UI  
+
+📅 Sept 2025 – Nov 2025
+
+---
+
+## 🎮 Flappy Bird Game
+
+```java
+Features:
+✔ Physics-based bird movement
+✔ Collision detection
+✔ Difficulty modes
+✔ High-score storage using File I/O
+✔ Java Swing animations
+```
 
 📅 Sept 2025 – Nov 2025
 
@@ -173,8 +258,11 @@ Features Included:
 
 # 📜 Certifications
 
-🏅 Human Computer Interaction — NPTEL  
-🏅 Operating System Basics — Cisco  
+🏅 GEN AI Camp — AlgoUniversity *(Jun 2026)*  
+🏅 Human Computer Interaction — NPTEL / IIT Madras *(Jan – Apr 2026)*  
+🏅 The Joy of Computing Using Python — NPTEL / IIT Madras *(Jul – Oct 2025)*  
+🏅 DBMS Course – Master the Fundamental & Advanced Concepts — Scaler *(May 2025)*  
+🏅 Operating System Basics — Cisco *(Mar 2025)*  
 
 ---
 
